@@ -274,7 +274,7 @@ export const DashboardPreview: React.FC = () => {
                              <ShieldCheck className="w-4 h-4 text-green-500" />
                              <span className="text-sm font-semibold text-charcoal-700">Safe Brand Vetting</span>
                            </div>
-                           <p className="text-xs text-charcoal-500">Automatically hides influencers with >15% fake followers or past controversies.</p>
+                           <p className="text-xs text-charcoal-500">Automatically hides influencers with &gt;15% fake followers or past controversies.</p>
                         </div>
                       </div>
                     </div>

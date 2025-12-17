@@ -186,7 +186,7 @@ export const IntelligenceLayer: React.FC = () => {
                           <div className="bg-charcoal-700/30 p-4 rounded-lg border border-charcoal-600">
                              <span className="text-sm text-charcoal-400">Viral Velocity</span>
                              <div className="text-3xl font-bold text-orange-400 mt-1">High</div>
-                             <p className="text-xs text-charcoal-400 mt-1">2 videos > 100k views today</p>
+                             <p className="text-xs text-charcoal-400 mt-1">2 videos &gt; 100k views today</p>
                           </div>
                        </div>
                        
